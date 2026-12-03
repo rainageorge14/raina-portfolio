@@ -1,6 +1,8 @@
 import type { Metadata, Viewport } from 'next';
 import { Cormorant_Garamond, DM_Sans, JetBrains_Mono } from 'next/font/google';
 import type { ReactNode } from 'react';
+import { SignatureSplash } from '@/components/animations/SignatureSplash';
+import { SPLASH_STORAGE_KEY } from '@/data/signature';
 import { SITE_IDENTITY } from '@/data/site';
 import { cn } from '@/lib/cn';
 import '@/styles/globals.css';
@@ -46,18 +48,30 @@ export const viewport: Viewport = {
   themeColor: '#F5F2EB',
 };
 
+const splashPreHydrationScript = `(function(){try{var seen=window.sessionStorage.getItem('${SPLASH_STORAGE_KEY}')==='1';var replay=${process.env.NODE_ENV === 'development' ? "new URLSearchParams(window.location.search).get('splash')==='1'" : 'false'};if(!seen||replay){document.documentElement.dataset.splash='pending';}}catch(e){}})();`;
+
 interface RootLayoutProps {
   readonly children: ReactNode;
 }
 
 export default function RootLayout({ children }: RootLayoutProps) {
   return (
-    <html lang="en" className={cn(cormorant.variable, dmSans.variable, jetbrainsMono.variable)}>
+    <html
+      lang="en"
+      suppressHydrationWarning
+      className={cn(cormorant.variable, dmSans.variable, jetbrainsMono.variable)}
+    >
+      <head>
+        <script dangerouslySetInnerHTML={{ __html: splashPreHydrationScript }} />
+      </head>
       <body>
-        <a href="#main-content" className="skip-link visually-hidden">
-          Skip to main content
-        </a>
-        {children}
+        <SignatureSplash />
+        <div id="app-shell">
+          <a href="#main-content" className="skip-link visually-hidden">
+            Skip to main content
+          </a>
+          {children}
+        </div>
       </body>
     </html>
   );

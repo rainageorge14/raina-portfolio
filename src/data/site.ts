@@ -18,7 +18,7 @@ export const PLANNED_ASSETS: readonly PlannedAsset[] = [
   {
     id: 'signature-svg',
     label: 'Handwritten Signature Vector',
-    expectedPath: 'public/branding/signature-r-george.svg',
+    expectedPath: 'public/branding/signature.svg',
     purpose: 'Opening black-and-white splash animation (capital R with George and underline).',
   },
   {

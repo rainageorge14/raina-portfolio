@@ -185,3 +185,13 @@
     border-radius: var(--radius-sm);
   }
 }
+
+/* Pre-hydration splash backdrop to prevent an initial warm-ivory flash on first visit */
+html[data-splash='pending']::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  z-index: 49;
+  background-color: var(--palette-near-black);
+  pointer-events: none;
+}
