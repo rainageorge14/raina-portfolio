@@ -1,0 +1,187 @@
+@import 'tailwindcss';
+@import './tokens.css';
+
+/* ==========================================================================
+   Tailwind v4 Theme Mapping
+   Exposes design tokens as utility classes (bg-ivory, text-charcoal, etc.)
+   ========================================================================== */
+
+@theme inline {
+  --color-near-black: var(--palette-near-black);
+  --color-ivory: var(--palette-warm-ivory);
+  --color-charcoal: var(--palette-charcoal);
+  --color-muted: var(--palette-muted-neutral);
+  --color-muted-readable: var(--palette-muted-readable);
+  --color-coral: var(--palette-coral);
+  --color-mustard: var(--palette-mustard);
+  --color-teal: var(--palette-muted-teal);
+  --color-dusty-pink: var(--palette-dusty-pink);
+
+  --color-background: var(--color-bg-primary);
+  --color-surface: var(--color-bg-elevated);
+  --color-foreground: var(--color-ink-primary);
+  --color-foreground-secondary: var(--color-ink-secondary);
+  --color-border-subtle: var(--color-border-subtle);
+  --color-border-strong: var(--color-border-strong);
+
+  --font-display: var(--font-cormorant), Georgia, 'Times New Roman', serif;
+  --font-sans: var(--font-dm-sans), system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: var(--font-jetbrains-mono), ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+/* ==========================================================================
+   Base Foundation & Reset
+   ========================================================================== */
+
+@layer base {
+  *,
+  *::before,
+  *::after {
+    box-sizing: border-box;
+  }
+
+  html {
+    color-scheme: light;
+    text-size-adjust: 100%;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    html {
+      scroll-behavior: smooth;
+    }
+  }
+
+  body {
+    margin: 0;
+    min-block-size: 100svh;
+    background-color: var(--color-bg-primary);
+    color: var(--color-ink-primary);
+    font-family: var(--font-sans);
+    font-size: var(--text-base);
+    line-height: var(--leading-normal);
+    text-rendering: optimizeLegibility;
+    text-align: start;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    margin: 0;
+    font-family: var(--font-display);
+    font-weight: 500;
+    line-height: var(--leading-tight);
+    color: var(--color-ink-primary);
+    text-wrap: balance;
+  }
+
+  p {
+    margin: 0;
+    text-wrap: pretty;
+    overflow-wrap: break-word;
+  }
+
+  a {
+    color: inherit;
+    text-underline-offset: 0.25em;
+  }
+
+  button,
+  input,
+  textarea,
+  select {
+    font: inherit;
+    color: inherit;
+  }
+
+  img,
+  picture,
+  video,
+  canvas,
+  svg {
+    display: block;
+    max-inline-size: 100%;
+  }
+
+  code,
+  kbd,
+  pre,
+  samp {
+    font-family: var(--font-mono);
+  }
+
+  /* Accessible Focus Indicators */
+  :focus-visible {
+    outline: 2px solid var(--color-focus-ring);
+    outline-offset: 3px;
+  }
+
+  @media (forced-colors: active) {
+    :focus-visible {
+      outline: 2px solid Highlight;
+      outline-offset: 3px;
+    }
+  }
+
+  ::selection {
+    background-color: var(--palette-charcoal);
+    color: var(--palette-warm-ivory);
+  }
+}
+
+/* ==========================================================================
+   Layout Containers & Accessibility Helpers
+   ========================================================================== */
+
+@layer components {
+  .container-narrow,
+  .container-content,
+  .container-wide {
+    width: 100%;
+    margin-inline: auto;
+    padding-inline: var(--space-gutter);
+  }
+
+  .container-narrow {
+    max-inline-size: var(--container-narrow);
+  }
+
+  .container-content {
+    max-inline-size: var(--container-content);
+  }
+
+  .container-wide {
+    max-inline-size: var(--container-wide);
+  }
+
+  .visually-hidden:where(:not(:focus-within, :active)) {
+    position: absolute !important;
+    clip-path: inset(50%) !important;
+    overflow: hidden !important;
+    width: 1px !important;
+    height: 1px !important;
+    margin: -1px !important;
+    padding: 0 !important;
+    border: 0 !important;
+    white-space: nowrap !important;
+  }
+
+  .skip-link {
+    position: fixed;
+    inset-block-start: var(--space-4);
+    inset-inline-start: var(--space-4);
+    z-index: 50;
+    padding: var(--space-2) var(--space-4);
+    background-color: var(--palette-charcoal);
+    color: var(--palette-warm-ivory);
+    font-family: var(--font-mono);
+    font-size: var(--text-xs);
+    letter-spacing: var(--tracking-wide);
+    text-decoration: none;
+    border-radius: var(--radius-sm);
+  }
+}
