@@ -6,9 +6,9 @@ Personal developer and designer portfolio for **Raina George** — aspiring full
 
 ## Current Development Phase
 
-**Phase 1 — Foundation and Architecture** (Active)
+**Phase 2 — Opening Handwritten Signature Splash Screen** (Active)
 
-Phase 1 establishes the Next.js App Router codebase, strict TypeScript configuration, Tailwind CSS v4 + CSS custom property design system, editorial typography, accessibility baseline, folder architecture, and a minimal temporary development page. No final homepage sections, split portrait, signature splash screen, or 3D scenes are implemented yet.
+Phase 2 adds a cinematic black-and-white (`#080808` / `#FFFFFF`) opening splash curtain powered by GSAP centerline SVG stroke animation of Raina George's original handwritten signature (`public/branding/signature.svg` and `public/branding/signature-white.png`). It plays once per browser session, supports `prefers-reduced-motion` and keyboard/button skip (`Skip` / `Esc`), and transitions smoothly into the Warm Ivory foundation page.
 
 See [`DEVELOPMENT_ROADMAP.md`](./DEVELOPMENT_ROADMAP.md) for the full 10-phase plan.
 
@@ -89,11 +89,12 @@ raina-portfolio/
 
 Original photography and handwritten vector artwork are not generated or substituted. Supply the following files in later phases:
 
-| Asset                       | Expected Location                                | Purpose                                                                                                          |
-| --------------------------- | ------------------------------------------------ | ---------------------------------------------------------------------------------------------------------------- |
-| Handwritten signature SVG   | `public/branding/signature-r-george.svg`         | Phase 2 black-and-white splash screen stroke animation (capital **R** integrated with **George** and underline). |
-| Designer portrait           | `public/images/portrait/portrait-designer.webp`  | Phase 4 split-portrait hero (designer side).                                                                     |
-| Developer portrait          | `public/images/portrait/portrait-developer.webp` | Phase 4 split-portrait hero (developer side).                                                                    |
-| Project case study visuals  | `public/images/projects/<slug>-cover.webp`       | Phase 6 selected works & project detail pages.                                                                   |
-| Playground experiment media | `public/images/playground/<slug>.webp`           | Phase 7 creative coding thumbnails/fallbacks.                                                                    |
-| Resume / CV                 | `public/documents/raina-george-resume.pdf`       | Phase 8 downloadable resume document.                                                                            |
+| Asset                       | Expected Location                                 | Purpose                                                                                                          |
+| --------------------------- | ------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------- |
+| Handwritten signature SVG   | `public/branding/signature.svg` _(present)_       | Phase 2 black-and-white splash screen stroke animation (capital **R** integrated with **George** and underline). |
+| Handwritten signature PNG   | `public/branding/signature-white.png` _(present)_ | High-resolution transparent white raster signature processed from `signature-original.png.jpeg`.                 |
+| Designer portrait           | `public/images/portrait/portrait-designer.webp`   | Phase 4 split-portrait hero (designer side).                                                                     |
+| Developer portrait          | `public/images/portrait/portrait-developer.webp`  | Phase 4 split-portrait hero (developer side).                                                                    |
+| Project case study visuals  | `public/images/projects/<slug>-cover.webp`        | Phase 6 selected works & project detail pages.                                                                   |
+| Playground experiment media | `public/images/playground/<slug>.webp`            | Phase 7 creative coding thumbnails/fallbacks.                                                                    |
+| Resume / CV                 | `public/documents/raina-george-resume.pdf`        | Phase 8 downloadable resume document.                                                                            |

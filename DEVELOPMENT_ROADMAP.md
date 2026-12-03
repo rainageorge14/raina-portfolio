@@ -4,7 +4,7 @@ Ten-phase roadmap for building **Raina George's** personal portfolio website.
 
 ---
 
-## Phase 1 — Foundation and Architecture _(Current — Completed)_
+## Phase 1 — Foundation and Architecture _(Completed)_
 
 - Audit workspace, dependencies, and configuration; initialize Git tracking.
 - Establish Next.js App Router, strict TypeScript, Tailwind CSS v4, ESLint, and Prettier.
@@ -13,11 +13,11 @@ Ten-phase roadmap for building **Raina George's** personal portfolio website.
 - Implement accessible global styles, reduced-motion support, root layout, and temporary development placeholder page.
 - Document architecture, design system, and missing original asset requirements.
 
-## Phase 2 — Opening Handwritten Signature Splash Screen
+## Phase 2 — Opening Handwritten Signature Splash Screen _(Current — Completed)_
 
-- Integrate the authentic handwritten signature SVG (`public/branding/signature-r-george.svg`: capital **R** with **George** and underline).
-- Build the black-and-white (`#080808` / `#FFFFFF`) splash curtain using GSAP stroke-draw choreography.
-- Support instant skip/reduced-motion completion and smooth transition into the Warm Ivory homepage without blocking repeat navigation or hurting LCP.
+- Process original handwritten signature (`public/branding/signature-original.png.jpeg`) into clean transparent white PNG (`public/branding/signature-white.png`) and grouped centerline SVG (`public/branding/signature.svg`: capital **R**, **George**, and underline).
+- Build `SignatureSplash`, `SignatureAnimation`, and `useSplashScreen` with GSAP stroke-dashoffset choreography (`0.0s – 4.0s`) on `#080808` / `#FFFFFF`.
+- Implement session-scoped playback (`sessionStorage`), pre-hydration flash guard, `prefers-reduced-motion` support, `Skip` / `Escape` accessibility, fail-safe unmount, and dev-only replay (`?splash=1` / `Replay splash`).
 
 ## Phase 3 — Global Navigation, Layout Chrome & Editorial Grid
 
