@@ -22,15 +22,15 @@ export const PLANNED_ASSETS: readonly PlannedAsset[] = [
     purpose: 'Opening black-and-white splash animation (capital R with George and underline).',
   },
   {
-    id: 'portrait-designer',
-    label: 'Designer Side Portrait',
-    expectedPath: 'public/images/portrait/portrait-designer.webp',
-    purpose: 'Split-portrait hero left/creative half representing UI/UX design.',
+    id: 'hero-portrait',
+    label: 'Split Portrait Artwork',
+    expectedPath: 'public/images/portrait/hero-portrait.webp',
+    purpose: 'Central split portrait connecting artistic design and monochrome engineering sides.',
   },
   {
-    id: 'portrait-developer',
-    label: 'Developer Side Portrait',
-    expectedPath: 'public/images/portrait/portrait-developer.webp',
-    purpose: 'Split-portrait hero right/engineering half representing full-stack development.',
+    id: 'resume-pdf',
+    label: 'Resume PDF',
+    expectedPath: 'public/documents/resume.pdf',
+    purpose: 'Downloadable Resume document linked from the primary navigation.',
   },
 ];

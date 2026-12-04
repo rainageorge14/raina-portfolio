@@ -6,9 +6,9 @@ Personal developer and designer portfolio for **Raina George** — aspiring full
 
 ## Current Development Phase
 
-**Phase 2 — Opening Handwritten Signature Splash Screen** (Active)
+**Phase 3 — Artistic Designer × Developer Homepage** (Active)
 
-Phase 2 adds a cinematic black-and-white (`#080808` / `#FFFFFF`) opening splash curtain powered by GSAP centerline SVG stroke animation of Raina George's original handwritten signature (`public/branding/signature.svg` and `public/branding/signature-white.png`). It plays once per browser session, supports `prefers-reduced-motion` and keyboard/button skip (`Skip` / `Esc`), and transitions smoothly into the Warm Ivory foundation page.
+Phase 3 delivers the editorial homepage featuring the dark handwritten signature navigation bar, accessible native-dialog mobile menu, finalized split-portrait hero (`public/images/portrait/hero-portrait.webp` on `#F5EFE7` warm ivory), dual-discipline typography (`designer.` × `<coder/>`), lightweight desktop GSAP pointer emphasis, splash-coordinated entrance choreography, and minimal below-the-fold anchor placeholders.
 
 See [`DEVELOPMENT_ROADMAP.md`](./DEVELOPMENT_ROADMAP.md) for the full 10-phase plan.
 
@@ -80,7 +80,7 @@ raina-portfolio/
 ## Design Direction
 
 - **Tone:** Artistic, editorial, interactive, minimal, expressive, and technically polished.
-- **Primary Theme (Homepage & Editorial Canvas):** Warm Ivory (`#F5F2EB`) paired with Charcoal (`#222222`) and readable muted neutrals (`#77736D` / `#5E5A54`).
+- **Primary Theme (Homepage & Editorial Canvas):** Warm Ivory (`#F5EFE7`) paired with Charcoal (`#222222`) and readable muted neutrals (`#77736D` / `#5E5A54`).
 - **Splash Screen Theme:** Near Black (`#080808`) and Pure White (`#FFFFFF`).
 - **Restrained Accents:** Coral (`#E47765`), Mustard (`#E9B44D`), Muted Teal (`#6B9990`), Dusty Pink (`#DF8B80`), applied sparingly and intentionally.
 - **Accessibility:** Native semantic landmarks, `:focus-visible` outlines, WCAG-compliant text contrast, zoom-friendly `rem`/`clamp()` typography, and `prefers-reduced-motion` support.
@@ -89,12 +89,11 @@ raina-portfolio/
 
 Original photography and handwritten vector artwork are not generated or substituted. Supply the following files in later phases:
 
-| Asset                       | Expected Location                                 | Purpose                                                                                                          |
-| --------------------------- | ------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------- |
-| Handwritten signature SVG   | `public/branding/signature.svg` _(present)_       | Phase 2 black-and-white splash screen stroke animation (capital **R** integrated with **George** and underline). |
-| Handwritten signature PNG   | `public/branding/signature-white.png` _(present)_ | High-resolution transparent white raster signature processed from `signature-original.png.jpeg`.                 |
-| Designer portrait           | `public/images/portrait/portrait-designer.webp`   | Phase 4 split-portrait hero (designer side).                                                                     |
-| Developer portrait          | `public/images/portrait/portrait-developer.webp`  | Phase 4 split-portrait hero (developer side).                                                                    |
-| Project case study visuals  | `public/images/projects/<slug>-cover.webp`        | Phase 6 selected works & project detail pages.                                                                   |
-| Playground experiment media | `public/images/playground/<slug>.webp`            | Phase 7 creative coding thumbnails/fallbacks.                                                                    |
-| Resume / CV                 | `public/documents/raina-george-resume.pdf`        | Phase 8 downloadable resume document.                                                                            |
+| Asset                       | Expected Location                                       | Purpose                                                                                                          |
+| --------------------------- | ------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------- |
+| Handwritten signature SVG   | `public/branding/signature.svg` _(present)_             | Phase 2 black-and-white splash screen stroke animation (capital **R** integrated with **George** and underline). |
+| Handwritten signature PNG   | `public/branding/signature-white.png` _(present)_       | High-resolution transparent white raster signature processed from `signature-original.png.jpeg`.                 |
+| Split portrait hero         | `public/images/portrait/hero-portrait.webp` _(present)_ | Finalized 1448×1086 lossless WebP split portrait (artistic left / monochrome right).                             |
+| Project case study visuals  | `public/images/projects/<slug>-cover.webp`              | Selected works & project detail pages.                                                                           |
+| Playground experiment media | `public/images/playground/<slug>.webp`                  | Creative coding thumbnails/fallbacks.                                                                            |
+| Resume / CV                 | `public/documents/resume.pdf`                           | Downloadable resume linked from the navigation bar (currently disabled/coming soon).                             |

@@ -79,6 +79,9 @@ export function SignatureSplash() {
       }
 
       const isFastExit = skippedRef.current || prefersReducedMotion;
+      window.dispatchEvent(
+        new CustomEvent('raina:splash-reveal', { detail: { immediate: isFastExit } })
+      );
       const tl = gsap.timeline({
         onComplete: () => {
           finishSplash();

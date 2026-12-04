@@ -1,13 +1,13 @@
 /* ==========================================================================
    Design Tokens — Raina George Portfolio
-   Primary theme: Warm Ivory (#F5F2EB) & Charcoal (#222222)
+   Primary theme: Warm Ivory (#F5EFE7) & Charcoal (#222222)
    Splash theme:  Near Black (#080808) & Pure White (#FFFFFF)
    ========================================================================== */
 
 :root {
   /* Raw Brand Palette */
   --palette-near-black: #080808;
-  --palette-warm-ivory: #f5f2eb;
+  --palette-warm-ivory: #f5efe7;
   --palette-charcoal: #222222;
   --palette-muted-neutral: #77736d;
   --palette-muted-readable: #5e5a54;
@@ -19,8 +19,8 @@
 
   /* Semantic Surfaces & Ink */
   --color-bg-primary: var(--palette-warm-ivory);
-  --color-bg-elevated: #faf8f4;
-  --color-bg-subtle: #ebe6dc;
+  --color-bg-elevated: #faf6f0;
+  --color-bg-subtle: #ebe4d9;
   --color-bg-splash: var(--palette-near-black);
 
   --color-ink-primary: var(--palette-charcoal);

@@ -45,7 +45,7 @@ export const metadata: Metadata = {
 export const viewport: Viewport = {
   width: 'device-width',
   initialScale: 1,
-  themeColor: '#F5F2EB',
+  themeColor: '#F5EFE7',
 };
 
 const splashPreHydrationScript = `(function(){try{var seen=window.sessionStorage.getItem('${SPLASH_STORAGE_KEY}')==='1';var replay=${process.env.NODE_ENV === 'development' ? "new URLSearchParams(window.location.search).get('splash')==='1'" : 'false'};if(!seen||replay){document.documentElement.dataset.splash='pending';}}catch(e){}})();`;
