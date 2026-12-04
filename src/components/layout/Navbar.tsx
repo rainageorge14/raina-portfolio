@@ -1,11 +1,11 @@
 import { ArrowUpRight } from 'lucide-react';
 import { MobileNavigation } from '@/components/layout/MobileNavigation';
-import { SignatureMark } from '@/components/ui/SignatureMark';
+import { BrandMonogram } from '@/components/ui/BrandMonogram';
 import { SocialIcon } from '@/components/ui/SocialIcon';
 import { NAV_LINKS, RESUME_CONFIG, SOCIAL_LINKS, type SocialLinkItem } from '@/data/navigation';
 
 /**
- * Editorial top navigation bar featuring the dark R–George signature mark,
+ * Editorial top navigation bar featuring the RG. monogram,
  * centralized section anchors, Resume status control, and verified social icons.
  */
 export function Navbar() {
@@ -22,9 +22,9 @@ export function Navbar() {
         <a
           href="#top"
           aria-label="Raina George — Home"
-          className="inline-flex shrink-0 items-center rounded-sm py-1 text-foreground transition-opacity hover:opacity-75"
+          className="group inline-flex shrink-0 items-center rounded-sm py-1"
         >
-          <SignatureMark className="h-8 w-auto sm:h-9" />
+          <BrandMonogram />
         </a>
 
         <nav aria-label="Primary" className="hidden md:block">
@@ -33,7 +33,7 @@ export function Navbar() {
               <li key={item.id}>
                 <a
                   href={item.href}
-                  className="relative py-1.5 font-sans text-sm tracking-[0.02em] text-foreground-secondary transition-colors hover:text-foreground"
+                  className="relative py-1.5 font-sans text-sm tracking-[0.02em] text-foreground-secondary transition-colors duration-200 after:absolute after:inset-x-0 after:bottom-0 after:h-px after:origin-left after:scale-x-0 after:bg-foreground after:transition-transform after:duration-300 hover:text-foreground hover:after:scale-x-100 motion-reduce:after:transition-none"
                 >
                   {item.label}
                 </a>

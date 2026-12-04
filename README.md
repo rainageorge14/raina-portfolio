@@ -8,7 +8,7 @@ Personal developer and designer portfolio for **Raina George** — aspiring full
 
 **Phase 3 — Artistic Designer × Developer Homepage** (Active)
 
-Phase 3 delivers the editorial homepage featuring the dark handwritten signature navigation bar, accessible native-dialog mobile menu, finalized split-portrait hero (`public/images/portrait/hero-portrait.webp` on `#F5EFE7` warm ivory), dual-discipline typography (`designer.` × `<coder/>`), lightweight desktop GSAP pointer emphasis, splash-coordinated entrance choreography, and minimal below-the-fold anchor placeholders.
+Phase 3 delivers the editorial homepage featuring the `RG.` serif monogram navigation bar, accessible native-dialog mobile menu, finalized static split-portrait hero (`public/images/portrait/hero-portrait.webp` on `#F5EFE7` warm ivory), dual-discipline typography (`designer.` × `<coder/>`) with understated decorative accents and gentle parallax, splash-coordinated entrance choreography, and minimal below-the-fold anchor placeholders.
 
 See [`DEVELOPMENT_ROADMAP.md`](./DEVELOPMENT_ROADMAP.md) for the full 10-phase plan.
 

@@ -2,7 +2,7 @@
 
 import { ArrowUpRight, Menu, X } from 'lucide-react';
 import { useCallback, useEffect, useRef, useState } from 'react';
-import { SignatureMark } from '@/components/ui/SignatureMark';
+import { BrandMonogram } from '@/components/ui/BrandMonogram';
 import { SocialIcon } from '@/components/ui/SocialIcon';
 import { NAV_LINKS, RESUME_CONFIG, SOCIAL_LINKS, type SocialLinkItem } from '@/data/navigation';
 
@@ -85,9 +85,9 @@ export function MobileNavigation() {
               href="#top"
               onClick={closeMenu}
               aria-label="Raina George — Back to top"
-              className="inline-flex items-center text-foreground"
+              className="group inline-flex items-center rounded-sm py-1"
             >
-              <SignatureMark className="h-9 w-auto" />
+              <BrandMonogram />
             </a>
 
             <button

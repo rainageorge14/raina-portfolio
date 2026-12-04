@@ -21,9 +21,9 @@ Ten-phase roadmap for building **Raina George's** personal portfolio website.
 
 ## Phase 3 — Artistic Designer × Developer Homepage _(Current — Completed)_
 
-- Convert `hero-portrait.webp.png` losslessly (`1448×1086`) to `public/images/portrait/hero-portrait.webp` and align `--palette-warm-ivory` to its sampled `#F5EFE7` backdrop so brushstrokes blend seamlessly without borders.
-- Centralize navigation, verified social destinations (`GitHub`), and `Resume` status in `src/data/navigation.ts`; build `Navbar` with dark `SignatureMark` and accessible native `<dialog>` `MobileNavigation`.
-- Build three-part `HeroSection` (`designer.` / `HeroPortrait` / `<coder/>`), subtle desktop `usePointerPosition` + GSAP `quickTo` emphasis, splash-coordinated `HeroEntrance`, and minimal below-the-fold anchor placeholders (`#work`, `#about`, `#playground`, `#contact`).
+- Convert `hero-portrait.webp.png` losslessly (`1448×1086`) to `public/images/portrait/hero-portrait.webp` and align `--palette-warm-ivory` to its sampled `#F5EFE7` backdrop so brushstrokes blend seamlessly without borders while keeping the portrait static and undistorted.
+- Centralize navigation, verified social destinations (`GitHub`), and `Resume` status in `src/data/navigation.ts`; build `Navbar` with editorial `RG.` `BrandMonogram` (preserving the Phase 2 handwritten signature in the splash screen) and accessible native `<dialog>` `MobileNavigation`.
+- Build three-part `HeroSection` (`HI, I'M RAINA GEORGE`, `designer.` / `HeroPortrait` / `<coder/>`), subtle decorative marks with gentle GSAP parallax, text emphasis, animated `EXPLORE MY WORK` scroll cue, splash-coordinated `HeroEntrance`, and minimal below-the-fold anchor placeholders (`#work`, `#about`, `#playground`, `#contact`).
 
 ## Phase 4 — About, Philosophy & Craft Narrative
 
