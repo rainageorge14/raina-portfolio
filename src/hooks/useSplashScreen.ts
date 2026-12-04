@@ -82,13 +82,21 @@ export function useSplashScreen(): UseSplashScreenResult {
         : 'done';
 
   useEffect(() => {
-    if (isHydrated) {
-      clearPreHydrationMask();
+    if (!isHydrated) {
+      return;
     }
-  }, [isHydrated]);
+    clearPreHydrationMask();
+    if (phase === 'done') {
+      document.documentElement.dataset.splashState = 'done';
+      window.dispatchEvent(new CustomEvent('raina:splash-reveal', { detail: { immediate: true } }));
+    } else if (phase === 'playing') {
+      document.documentElement.dataset.splashState = 'playing';
+    }
+  }, [isHydrated, phase]);
 
   const beginExit = useCallback(() => {
     writeSessionSeen();
+    document.documentElement.dataset.splashState = 'revealing';
     setOverridePhase((current) =>
       current === 'exiting' || current === 'done' ? current : 'exiting'
     );
@@ -97,6 +105,8 @@ export function useSplashScreen(): UseSplashScreenResult {
   const finishSplash = useCallback(() => {
     writeSessionSeen();
     clearPreHydrationMask();
+    document.documentElement.dataset.splashState = 'done';
+    window.dispatchEvent(new CustomEvent('raina:splash-reveal', { detail: { immediate: true } }));
     setOverridePhase('done');
   }, []);
 
